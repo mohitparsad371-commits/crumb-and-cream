@@ -1,0 +1,1955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2c1810">
+  <meta name="description" content="Crumb & Cream Delhi — Freshly baked 100% Eggless cakes, custom birthday & anniversary cakes, chocolate truffle, and midnight cake delivery across New Delhi.">
+  <meta name="keywords" content="Online Cake Delivery Delhi, Eggless Cakes New Delhi, Custom Birthday Cake Delhi, Crumb and Cream Delhi, Midnight Cake Delivery">
+  <title>Crumb &amp; Cream | Freshly Baked Cakes &amp; Delivery — New Delhi</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+
+  <!-- Local Bakery SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Crumb & Cream Delhi",
+    "description": "Freshly baked handcrafted cakes, 100% eggless options, custom celebration cakes, and same-day delivery in New Delhi.",
+    "telephone": "+91-7827566682",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "New Delhi",
+      "addressRegion": "Delhi",
+      "addressCountry": "IN"
+    },
+    "servesCuisine": "Bakery, Cakes, Desserts",
+    "priceRange": "₹₹",
+    "sameAs": [
+      "https://www.instagram.com/crumbandcream.delhi"
+    ]
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. LUXURY BAKERY COLOR SYSTEM & TOKENS
+       ========================================================================== */
+    :root {
+      --cocoa-950: #1b0f0a;
+      --cocoa-900: #2c1810;
+      --cocoa-800: #3f2419;
+      --cocoa-700: #593526;
+      --gold-500: #c59852;
+      --gold-400: #dbb372;
+      --gold-100: #f8eedc;
+      --blush-600: #c95f6b;
+      --blush-500: #de7a85;
+      --blush-100: #fcebef;
+      --cream-50: #fdfaf7;
+      --cream-100: #f6ede4;
+      --cream-200: #eadccf;
+      --ink-900: #241712;
+      --ink-600: #665148;
+      --ink-400: #937d73;
+      --veg-green: #16a34a;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1eb857;
+      --white: #ffffff;
+      --font-serif: "Playfair Display", Georgia, serif;
+      --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --radius-xl: 28px;
+      --radius-full: 9999px;
+      --shadow-sm: 0 8px 24px rgba(44, 24, 16, 0.06);
+      --shadow-md: 0 16px 40px rgba(44, 24, 16, 0.10);
+      --shadow-lg: 0 26px 64px rgba(27, 15, 10, 0.22);
+      --ease: 0.22s ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 86px;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      color: var(--ink-900);
+      background: var(--cream-50);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--cocoa-900);
+      line-height: 1.18;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    img { max-width: 100%; display: block; }
+    button, input, select, textarea { font: inherit; }
+
+    .container {
+      width: min(1180px, calc(100% - 36px));
+      margin-inline: auto;
+    }
+
+    .section { padding: 86px 0; }
+
+    /* ==========================================================================
+       2. BUTTONS & TYPOGRAPHY HELPERS
+       ========================================================================== */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold-500);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: currentColor;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 48px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 2.95rem);
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      color: var(--ink-600);
+      font-size: 1.03rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 24px;
+      border-radius: var(--radius-full);
+      font-weight: 700;
+      font-size: 0.92rem;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      transition: transform var(--ease), box-shadow var(--ease), background var(--ease), border-color var(--ease);
+      white-space: nowrap;
+    }
+
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+      color: var(--cocoa-950);
+      box-shadow: 0 10px 26px rgba(197, 152, 82, 0.30);
+    }
+
+    .btn-cocoa {
+      background: var(--cocoa-900);
+      color: var(--cream-50);
+    }
+
+    .btn-cocoa:hover {
+      background: var(--cocoa-800);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-outline-cream {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--cream-50);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-outline-cream:hover {
+      background: rgba(255, 255, 255, 0.16);
+      border-color: var(--gold-400);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: var(--white);
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.30);
+    }
+
+    .btn-whatsapp:hover { background: var(--whatsapp-dark); }
+
+    /* ==========================================================================
+       3. TOP BAR & STICKY NAVIGATION
+       ========================================================================== */
+    .promo-bar {
+      background: var(--cocoa-950);
+      color: var(--cream-100);
+      font-size: 0.8rem;
+      padding: 9px 0;
+      text-align: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .promo-bar span { color: var(--gold-400); font-weight: 700; }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(44, 24, 16, 0.96);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      color: var(--white);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--gold-400), var(--gold-500));
+      color: var(--cocoa-950);
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 1.05rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      letter-spacing: 0.4px;
+      color: var(--cream-50);
+    }
+
+    .brand-text small {
+      display: block;
+      font-size: 0.66rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold-400);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+    }
+
+    .nav-links a {
+      color: var(--cream-200);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: color var(--ease);
+    }
+
+    .nav-links a:hover { color: var(--gold-400); }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cart-trigger {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: var(--radius-full);
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(219, 179, 114, 0.45);
+      color: var(--cream-50);
+      font-weight: 700;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: background var(--ease);
+    }
+
+    .cart-trigger:hover { background: rgba(219, 179, 114, 0.22); }
+
+    .cart-badge {
+      min-width: 22px;
+      height: 22px;
+      padding: 0 6px;
+      border-radius: var(--radius-full);
+      background: var(--gold-400);
+      color: var(--cocoa-950);
+      font-size: 0.76rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: var(--white);
+      place-items: center;
+      cursor: pointer;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION
+       ========================================================================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 82% 20%, rgba(219, 179, 114, 0.20), transparent 36%),
+        radial-gradient(circle at 10% 90%, rgba(222, 122, 133, 0.16), transparent 34%),
+        linear-gradient(135deg, var(--cocoa-950), var(--cocoa-900) 55%, var(--cocoa-800));
+      color: var(--cream-50);
+      padding: 78px 0 92px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      color: var(--white);
+      font-size: clamp(2.55rem, 5.2vw, 4.4rem);
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      color: var(--gold-400);
+      font-style: italic;
+    }
+
+    .hero-sub {
+      color: var(--cream-200);
+      font-size: 1.08rem;
+      max-width: 560px;
+      margin-bottom: 30px;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+
+    .hero-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      font-size: 0.86rem;
+      color: var(--cream-200);
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .hero-pills span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .hero-showcase {
+      position: relative;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      border: 1px solid rgba(219, 179, 114, 0.35);
+      box-shadow: var(--shadow-lg);
+      background: var(--cocoa-800);
+    }
+
+    .hero-showcase img {
+      width: 100%;
+      height: 430px;
+      object-fit: cover;
+    }
+
+    .hero-float-card {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      background: rgba(27, 15, 10, 0.86);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(219, 179, 114, 0.35);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-float-card strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      color: var(--white);
+    }
+
+    .hero-float-card small {
+      color: var(--gold-400);
+      font-size: 0.82rem;
+    }
+
+    /* ==========================================================================
+       5. TRUST HIGHLIGHTS STRIP
+       ========================================================================== */
+    .trust-strip {
+      background: var(--white);
+      border-bottom: 1px solid var(--cream-200);
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      padding: 26px 0;
+    }
+
+    .trust-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .trust-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: var(--cream-100);
+      color: var(--cocoa-900);
+      display: grid;
+      place-items: center;
+      font-size: 1.25rem;
+      flex-shrink: 0;
+    }
+
+    .trust-box strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--cocoa-900);
+    }
+
+    .trust-box span {
+      font-size: 0.82rem;
+      color: var(--ink-600);
+    }
+
+    /* ==========================================================================
+       6. CAKE MENU & INTERACTIVE STOREFRONT
+       ========================================================================== */
+    .menu-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .filter-btn {
+      padding: 10px 18px;
+      border-radius: var(--radius-full);
+      border: 1.5px solid var(--cream-200);
+      background: var(--white);
+      color: var(--ink-600);
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: all var(--ease);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--cocoa-900);
+      color: var(--cocoa-900);
+    }
+
+    .filter-btn.active {
+      background: var(--cocoa-900);
+      border-color: var(--cocoa-900);
+      color: var(--cream-50);
+    }
+
+    .search-box {
+      position: relative;
+      min-width: 240px;
+      flex: 0 1 280px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 11px 16px 11px 40px;
+      border-radius: var(--radius-full);
+      border: 1.5px solid var(--cream-200);
+      background: var(--white);
+      color: var(--ink-900);
+      outline: none;
+    }
+
+    .search-box input:focus { border-color: var(--gold-500); }
+
+    .search-box svg {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-400);
+    }
+
+    .cake-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+
+    .cake-card {
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--ease), box-shadow var(--ease);
+    }
+
+    .cake-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .cake-img-wrap {
+      position: relative;
+      height: 245px;
+      background: var(--cream-100);
+      overflow: hidden;
+    }
+
+    .cake-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .cake-card:hover .cake-img-wrap img { transform: scale(1.06); }
+
+    .cake-badges {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .tag-pill {
+      padding: 5px 11px;
+      border-radius: var(--radius-full);
+      background: rgba(44, 24, 16, 0.88);
+      color: var(--gold-400);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .veg-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.94);
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--veg-green);
+    }
+
+    .veg-dot {
+      width: 11px;
+      height: 11px;
+      border: 1.5px solid var(--veg-green);
+      border-radius: 3px;
+      display: grid;
+      place-items: center;
+    }
+
+    .veg-dot::after {
+      content: "";
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--veg-green);
+    }
+
+    .cake-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .cake-body h3 {
+      font-size: 1.24rem;
+      margin-bottom: 6px;
+    }
+
+    .cake-desc {
+      color: var(--ink-600);
+      font-size: 0.87rem;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .weight-selector {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .weight-opt {
+      padding: 7px 6px;
+      border-radius: 9px;
+      border: 1.5px solid var(--cream-200);
+      background: var(--cream-50);
+      color: var(--ink-600);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--ease);
+    }
+
+    .weight-opt.active {
+      border-color: var(--cocoa-900);
+      background: var(--gold-100);
+      color: var(--cocoa-900);
+    }
+
+    .cake-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--cream-100);
+    }
+
+    .price-block strong {
+      display: block;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--cocoa-900);
+    }
+
+    .price-block small {
+      font-size: 0.75rem;
+      color: var(--ink-400);
+    }
+
+    .add-cart-btn {
+      padding: 10px 18px;
+      border-radius: var(--radius-full);
+      background: var(--cocoa-900);
+      color: var(--cream-50);
+      border: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: background var(--ease), transform var(--ease);
+    }
+
+    .add-cart-btn:hover {
+      background: var(--cocoa-700);
+      transform: scale(1.03);
+    }
+
+    .add-cart-btn.added {
+      background: var(--veg-green);
+      color: var(--white);
+    }
+
+    /* ==========================================================================
+       7. CUSTOM / PHOTO / THEME CAKE SECTION
+       ========================================================================== */
+    .custom-section {
+      background: var(--cream-100);
+      border-top: 1px solid var(--cream-200);
+      border-bottom: 1px solid var(--cream-200);
+    }
+
+    .custom-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .custom-info h2 {
+      font-size: clamp(2rem, 3.8vw, 2.8rem);
+      margin-bottom: 16px;
+    }
+
+    .custom-info p {
+      color: var(--ink-600);
+      margin-bottom: 22px;
+      font-size: 1.02rem;
+    }
+
+    .occasion-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .occasion-item {
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-sm);
+      padding: 13px 15px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--cocoa-900);
+    }
+
+    .custom-form-card {
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-xl);
+      padding: 34px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .custom-form-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 6px;
+    }
+
+    .custom-form-card > p {
+      font-size: 0.88rem;
+      color: var(--ink-600);
+      margin-bottom: 22px;
+    }
+
+    .form-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field { margin-bottom: 15px; }
+
+    .field label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--cocoa-900);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--cream-200);
+      background: var(--cream-50);
+      color: var(--ink-900);
+      outline: none;
+      transition: border-color var(--ease);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      border-color: var(--gold-500);
+      background: var(--white);
+    }
+
+    .field textarea { min-height: 85px; resize: vertical; }
+
+    /* ==========================================================================
+       8. HOW IT WORKS, REVIEWS & FAQS
+       ========================================================================== */
+    .steps-grid, .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .step-card, .review-card {
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--cocoa-900);
+      color: var(--gold-400);
+      font-family: var(--font-serif);
+      font-weight: 800;
+      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+      margin-bottom: 18px;
+    }
+
+    .step-card h3 { font-size: 1.18rem; margin-bottom: 8px; }
+    .step-card p { font-size: 0.92rem; color: var(--ink-600); }
+
+    .stars { color: var(--gold-500); letter-spacing: 2px; margin-bottom: 12px; }
+    .review-card p { font-size: 0.93rem; color: var(--ink-600); font-style: italic; margin-bottom: 16px; }
+    .review-card strong { display: block; font-size: 0.92rem; color: var(--cocoa-900); }
+    .review-card small { font-size: 0.8rem; color: var(--ink-400); }
+
+    .faq-wrap {
+      max-width: 800px;
+      margin-inline: auto;
+      display: grid;
+      gap: 12px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+    }
+
+    summary {
+      font-weight: 700;
+      color: var(--cocoa-900);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    summary::after { content: "+"; font-size: 1.3rem; color: var(--gold-500); }
+    details[open] summary::after { content: "−"; }
+    details p { margin-top: 12px; font-size: 0.92rem; color: var(--ink-600); }
+
+    /* ==========================================================================
+       9. SLIDE-OUT CART & WHATSAPP CHECKOUT DRAWER
+       ========================================================================== */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 15, 10, 0.58);
+      backdrop-filter: blur(4px);
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--ease);
+    }
+
+    .drawer-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      width: min(460px, 100%);
+      background: var(--cream-50);
+      z-index: 210;
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: -12px 0 40px rgba(0, 0, 0, 0.25);
+    }
+
+    .cart-drawer.open { transform: translateX(0); }
+
+    .drawer-head {
+      padding: 20px 24px;
+      background: var(--cocoa-900);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .drawer-head h3 { color: var(--white); font-size: 1.25rem; }
+
+    .close-drawer {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: transparent;
+      color: var(--white);
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+
+    .drawer-body {
+      padding: 20px 24px;
+      overflow-y: auto;
+      flex-grow: 1;
+    }
+
+    .empty-cart {
+      text-align: center;
+      padding: 46px 16px;
+      color: var(--ink-600);
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px;
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+    }
+
+    .cart-item strong { display: block; font-size: 0.94rem; color: var(--cocoa-900); }
+    .cart-item small { color: var(--ink-600); font-size: 0.8rem; }
+
+    .qty-control {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .qty-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      border: 1px solid var(--cream-200);
+      background: var(--cream-100);
+      color: var(--cocoa-900);
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .addons-box {
+      background: var(--white);
+      border: 1px solid var(--cream-200);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin: 16px 0;
+    }
+
+    .addons-box h4 {
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: var(--cocoa-900);
+    }
+
+    .addon-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      padding: 6px 0;
+      color: var(--ink-600);
+    }
+
+    .addon-row label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+    }
+
+    .addon-row input { accent-color: var(--cocoa-900); width: 16px; height: 16px; }
+
+    .bill-summary {
+      background: var(--gold-100);
+      border-radius: var(--radius-md);
+      padding: 15px 16px;
+      margin: 16px 0;
+      font-size: 0.88rem;
+    }
+
+    .bill-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      color: var(--ink-600);
+    }
+
+    .bill-total {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 10px;
+      margin-top: 8px;
+      border-top: 1px dashed var(--gold-500);
+      font-weight: 800;
+      font-size: 1.08rem;
+      color: var(--cocoa-900);
+    }
+
+    /* ==========================================================================
+       10. FOOTER & FLOATING BUTTONS
+       ========================================================================== */
+    .site-footer {
+      background: var(--cocoa-950);
+      color: var(--cream-200);
+      padding: 50px 0 32px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover { color: var(--gold-400); }
+
+    .footer-bottom {
+      padding-top: 22px;
+      font-size: 0.82rem;
+      color: var(--ink-400);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .float-wa {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 80;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 19px;
+      border-radius: var(--radius-full);
+      background: var(--whatsapp);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.38);
+    }
+
+    .float-wa:hover { background: var(--whatsapp-dark); }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 28px;
+      transform: translateX(-50%) translateY(80px);
+      background: var(--cocoa-900);
+      color: var(--cream-50);
+      padding: 12px 22px;
+      border-radius: var(--radius-full);
+      font-size: 0.88rem;
+      font-weight: 600;
+      z-index: 300;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.25s ease;
+    }
+
+    .toast.show { transform: translateX(-50%) translateY(0); }
+
+    /* ==========================================================================
+       11. RESPONSIVE DESIGN
+       ========================================================================== */
+    @media (max-width: 960px) {
+      .hero-grid, .custom-grid { grid-template-columns: 1fr; }
+      .cake-grid { grid-template-columns: repeat(2, 1fr); }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      .menu-toggle { display: grid; }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 16px;
+        right: 16px;
+        background: var(--cocoa-800);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: var(--radius-md);
+        padding: 14px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+      }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 10px 12px; border-radius: 8px; }
+      .nav-links a:hover { background: rgba(255, 255, 255, 0.08); }
+      .section { padding: 64px 0; }
+      .hero { padding: 54px 0 66px; }
+      .hero-showcase img { height: 320px; }
+      .cake-grid, .steps-grid, .reviews-grid, .form-2col, .occasion-list, .trust-grid {
+        grid-template-columns: 1fr;
+      }
+      .custom-form-card { padding: 24px; }
+      .float-wa span { display: none; }
+      .float-wa { width: 54px; height: 54px; padding: 0; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP PROMO BAR -->
+  <div class="promo-bar">
+    🎂 Free Delivery in Delhi on orders above <span>₹799</span> · 100% Eggless Options · Same-Day &amp; Midnight Delivery
+  </div>
+
+  <!-- STICKY HEADER -->
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a class="brand" href="#home">
+        <div class="brand-mark">C&amp;C</div>
+        <div class="brand-text">
+          <strong>Crumb &amp; Cream</strong>
+          <small>Delhi Bakehouse</small>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#menu">Cake Menu</a></li>
+        <li><a href="#custom">Custom Cakes</a></li>
+        <li><a href="#how">How to Order</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button class="cart-trigger" id="openCartBtn" type="button" aria-label="Open Cake Cart">
+          <span>🛒 Cart</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">New Delhi · Artisan Bakery</span>
+          <h1>Handcrafted Cakes for <em>Every Celebration.</em></h1>
+          <p class="hero-sub">
+            Soft, freshly baked 100% eggless cakes delivered right to your doorstep in Delhi. Pick your flavour, choose your weight, add a personal message, and order in seconds on WhatsApp.
+          </p>
+          <div class="hero-btns">
+            <a class="btn btn-gold" href="#menu">Explore Cake Menu →</a>
+            <a class="btn btn-outline-cream" href="#custom">Book Custom / Photo Cake</a>
+          </div>
+          <div class="hero-pills">
+            <span>✓ 100% Freshly Baked</span>
+            <span>✓ Same-Day Delivery in Delhi</span>
+            <span>✓ Custom Name on Cake</span>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=80" alt="Signature Belgian Chocolate Truffle Cake by Crumb & Cream Delhi">
+          <div class="hero-float-card">
+            <div>
+              <strong>Belgian Chocolate Truffle</strong>
+              <small>Most Loved Bestseller · Starting ₹549</small>
+            </div>
+            <a class="btn btn-gold" href="#menu" style="padding: 9px 16px; font-size: 0.82rem;">Order Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <div class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-box">
+          <div class="trust-icon">🌿</div>
+          <div><strong>100% Eggless Cakes</strong><span>Pure veg &amp; hygienic kitchen</span></div>
+        </div>
+        <div class="trust-box">
+          <div class="trust-icon">⚡</div>
+          <div><strong>Express Delivery</strong><span>2–3 hour delivery across Delhi</span></div>
+        </div>
+        <div class="trust-box">
+          <div class="trust-icon">🌙</div>
+          <div><strong>Midnight Surprises</strong><span>11:00 PM – 12:00 AM slot available</span></div>
+        </div>
+        <div class="trust-box">
+          <div class="trust-icon">✍️</div>
+          <div><strong>Free Personalization</strong><span>Custom birthday/anniversary message</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE CAKE MENU -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Fresh From The Oven</span>
+          <h2>Choose Your Favourite Cake</h2>
+          <p>Select weight (0.5 Kg, 1 Kg, or 2 Kg) to see instant pricing, add to cart, and confirm directly on WhatsApp.</p>
+        </div>
+
+        <div class="menu-controls">
+          <div class="filter-pills" id="filterPills">
+            <button class="filter-btn active" type="button" data-cat="all">All Cakes</button>
+            <button class="filter-btn" type="button" data-cat="chocolate">Chocolate</button>
+            <button class="filter-btn" type="button" data-cat="fruit">Fruit &amp; Classic</button>
+            <button class="filter-btn" type="button" data-cat="gourmet">Gourmet &amp; Fusion</button>
+            <button class="filter-btn" type="button" data-cat="jars">Jar Cakes &amp; Combos</button>
+          </div>
+
+          <div class="search-box">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="search" id="cakeSearch" placeholder="Search chocolate, red velvet...">
+          </div>
+        </div>
+
+        <div class="cake-grid" id="cakeGrid">
+          <!-- Cakes dynamically rendered via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM / THEME / PHOTO CAKE BOOKING -->
+    <section class="section custom-section" id="custom">
+      <div class="container custom-grid">
+        <div class="custom-info">
+          <span class="eyebrow">Made Just For You</span>
+          <h2>Want a Custom Designer or Photo Cake?</h2>
+          <p>
+            Saw a dream cake design on Instagram or Pinterest? Share your occasion, flavour, and details below — you can send us the reference picture directly on WhatsApp and we will bake it fresh for you!
+          </p>
+          <div class="occasion-list">
+            <div class="occasion-item">🎈 Kids Theme &amp; Cartoon Cakes</div>
+            <div class="occasion-item">💍 Multi-Tier Anniversary Cakes</div>
+            <div class="occasion-item">📸 Edible Photo Print Cakes</div>
+            <div class="occasion-item">🔨 Trending Pinata &amp; Bento Cakes</div>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--cocoa-700); font-weight: 600;">
+            📞 Need urgent help? Call or WhatsApp: <a href="tel:+917827566682" style="text-decoration: underline;">+91 78275 66682</a>
+          </p>
+        </div>
+
+        <form class="custom-form-card" id="customCakeForm">
+          <h3>Request a Custom Cake Quote</h3>
+          <p>Fill the quick details — WhatsApp will open so you can also attach a design photo.</p>
+
+          <div class="form-2col">
+            <div class="field">
+              <label for="custName">Your Name *</label>
+              <input id="custName" type="text" placeholder="Enter your name" required>
+            </div>
+            <div class="field">
+              <label for="custPhone">WhatsApp Number *</label>
+              <input id="custPhone" type="tel" placeholder="10-digit mobile number" required>
+            </div>
+          </div>
+
+          <div class="form-2col">
+            <div class="field">
+              <label for="custOccasion">Occasion *</label>
+              <select id="custOccasion" required>
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Kids Theme Party">Kids Theme Party</option>
+                <option value="Photo Cake">Edible Photo Cake</option>
+                <option value="Engagement / Wedding">Engagement / Wedding</option>
+                <option value="Corporate / Other">Corporate / Other</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="custFlavour">Preferred Flavour *</label>
+              <select id="custFlavour" required>
+                <option value="Belgian Chocolate Truffle">Belgian Chocolate Truffle</option>
+                <option value="Red Velvet Cream Cheese">Red Velvet Cream Cheese</option>
+                <option value="Fresh Strawberry & Cream">Fresh Strawberry &amp; Cream</option>
+                <option value="Butterscotch Crunch">Butterscotch Crunch</option>
+                <option value="Pineapple Fresh Cream">Pineapple Fresh Cream</option>
+                <option value="Rasmalai / Fusion">Rasmalai / Fusion</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-2col">
+            <div class="field">
+              <label for="custWeight">Approx. Weight</label>
+              <select id="custWeight">
+                <option value="0.5 Kg (Bento / Small)">0.5 Kg</option>
+                <option value="1 Kg" selected>1 Kg</option>
+                <option value="1.5 Kg">1.5 Kg</option>
+                <option value="2 Kg">2 Kg</option>
+                <option value="3 Kg+ (Multi-Tier)">3 Kg+ (Multi-Tier)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="custDate">Delivery Date *</label>
+              <input id="custDate" type="date" required>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="custNotes">Design Idea &amp; Message on Cake</label>
+            <textarea id="custNotes" placeholder="Example: Blush pink floral theme, text 'Happy Birthday Priya', delivery in South Delhi..."></textarea>
+          </div>
+
+          <button class="btn btn-whatsapp" type="submit" style="width: 100%;">
+            Send Custom Design Request on WhatsApp →
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">3 Simple Steps</span>
+          <h2>How Online Ordering Works</h2>
+          <p>No lengthy signups or hidden platform fees. Direct fresh bakery ordering in under a minute.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">1</div>
+            <h3>Pick Cake &amp; Weight</h3>
+            <p>Browse our menu, choose 0.5 Kg, 1 Kg, or 2 Kg, and add your favourite cakes and party add-ons to the cart.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">2</div>
+            <h3>Confirm on WhatsApp</h3>
+            <p>Enter the cake message, delivery time slot, and Delhi address. One tap sends your complete bill to our WhatsApp.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">3</div>
+            <h3>Fresh Bake &amp; Doorstep Delivery</h3>
+            <p>Once confirmed via UPI/payment, we bake your cake fresh and deliver it safely right on time for your celebration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section" id="reviews" style="background: var(--white); border-top: 1px solid var(--cream-200);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Sweet Words</span>
+          <h2>Loved by Cake Lovers in Delhi</h2>
+          <p>Real smiles from birthdays, anniversaries, and midnight surprises across Delhi.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Ordered the Belgian Chocolate Truffle for my sister’s birthday. Super moist, rich chocolate, and arrived right on time in Rohini!”</p>
+            <strong>Neha Malhotra</strong>
+            <small>Birthday Cake · New Delhi</small>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“The Strawberry Blush cake looked straight out of Pinterest and tasted heavenly. Best part — 100% eggless and not overly sweet.”</p>
+            <strong>Rohan Khanna</strong>
+            <small>Anniversary Surprise · South Delhi</small>
+          </article>
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>“Booked a midnight delivery at 11:30 PM through WhatsApp. Very smooth coordination and the cake packaging was super neat.”</p>
+            <strong>Simran Kaur</strong>
+            <small>Midnight Order · West Delhi</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQS -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Quick Answers</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-wrap">
+          <details open>
+            <summary>Are all your cakes 100% Eggless?</summary>
+            <p>Yes! All standard and custom cakes at Crumb &amp; Cream are 100% eggless and freshly prepared in a clean, hygienic kitchen.</p>
+          </details>
+          <details>
+            <summary>How much advance notice do you need for delivery?</summary>
+            <p>Regular flavours can be delivered within 2 to 3 hours across Delhi. For customized theme cakes or multi-tier cakes, we recommend ordering at least 12 to 24 hours in advance.</p>
+          </details>
+          <details>
+            <summary>Do you offer Midnight Cake Delivery in Delhi?</summary>
+            <p>Yes, we deliver between 11:00 PM and 12:00 AM across most Delhi locations (extra ₹150 midnight delivery charge applies). Please book before 7:00 PM for same-night midnight slots.</p>
+          </details>
+          <details>
+            <summary>How do I pay for my cake order?</summary>
+            <p>Once you submit your order on WhatsApp, we confirm availability and share our UPI / QR code (GPay, PhonePe, Paytm) to confirm your slot.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="brand">
+          <div class="brand-mark">C&amp;C</div>
+          <div class="brand-text">
+            <strong>Crumb &amp; Cream</strong>
+            <small>Freshly Baked Cakes · New Delhi</small>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="#menu">Cake Menu</a>
+          <a href="#custom">Custom Cakes</a>
+          <a href="#faq">FAQs</a>
+          <a href="tel:+917827566682">+91 78275 66682</a>
+          <a href="https://www.instagram.com/crumbandcream.delhi" target="_blank" rel="noopener">Instagram @crumbandcream.delhi ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Delivering Fresh Cakes Across New Delhi · Open Daily 10:00 AM – 11:30 PM</span>
+        <span>© <span id="year"></span> Crumb &amp; Cream Delhi. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a class="float-wa" href="https://wa.me/917827566682?text=Hi%20Crumb%20%26%20Cream%20Delhi!%20I%20would%20like%20to%20order%20a%20cake." target="_blank" rel="noopener" aria-label="Order on WhatsApp">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <!-- SLIDE-OUT CART & WHATSAPP CHECKOUT DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-head">
+      <h3>Your Cake Basket 🎂</h3>
+      <button class="close-drawer" id="closeCartBtn" type="button" aria-label="Close Cart">×</button>
+    </div>
+
+    <div class="drawer-body">
+      <div id="cartItemsList"></div>
+
+      <div id="checkoutArea" style="display: none;">
+        <!-- Optional Party Add-ons -->
+        <div class="addons-box">
+          <h4>Party Add-ons (Optional)</h4>
+          <div class="addon-row">
+            <label><input type="checkbox" class="addon-check" value="Sparkle Candle" data-price="40"> Sparkle Candle</label>
+            <strong>+₹40</strong>
+          </div>
+          <div class="addon-row">
+            <label><input type="checkbox" class="addon-check" value="Happy Birthday Acrylic Topper" data-price="60"> Happy Birthday Topper</label>
+            <strong>+₹60</strong>
+          </div>
+          <div class="addon-row">
+            <label><input type="checkbox" class="addon-check" value="Birthday Greeting Card" data-price="50"> Greeting Card</label>
+            <strong>+₹50</strong>
+          </div>
+          <div class="addon-row">
+            <label><input type="checkbox" checked disabled> Knife &amp; Basic Candles</label>
+            <strong style="color: var(--veg-green);">FREE</strong>
+          </div>
+        </div>
+
+        <!-- Delivery & Cake Message Details -->
+        <form id="cartCheckoutForm">
+          <div class="field">
+            <label for="orderMsg">Message to Write on Cake</label>
+            <input id="orderMsg" type="text" placeholder="e.g. Happy Birthday Aman ❤️">
+          </div>
+          <div class="form-2col">
+            <div class="field">
+              <label for="orderName">Your Name *</label>
+              <input id="orderName" type="text" placeholder="Full Name" required>
+            </div>
+            <div class="field">
+              <label for="orderPhone">Mobile Number *</label>
+              <input id="orderPhone" type="tel" placeholder="10-digit number" required>
+            </div>
+          </div>
+          <div class="form-2col">
+            <div class="field">
+              <label for="orderDate">Delivery Date *</label>
+              <input id="orderDate" type="date" required>
+            </div>
+            <div class="field">
+              <label for="orderSlot">Time Slot *</label>
+              <select id="orderSlot" required>
+                <option value="Morning (10 AM - 1 PM)" data-fee="0">Morning (10AM–1PM)</option>
+                <option value="Afternoon (1 PM - 5 PM)" data-fee="0">Afternoon (1PM–5PM)</option>
+                <option value="Evening (5 PM - 9 PM)" data-fee="0" selected>Evening (5PM–9PM)</option>
+                <option value="Midnight (11 PM - 12 AM)" data-fee="150">Midnight (+₹150)</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="orderAddress">Full Delivery Address (Delhi) *</label>
+            <textarea id="orderAddress" placeholder="House No, Street, Landmark, Pin Code..." required></textarea>
+          </div>
+
+          <div class="bill-summary">
+            <div class="bill-row"><span>Cakes Subtotal</span><strong id="billSubtotal">₹0</strong></div>
+            <div class="bill-row"><span>Add-ons</span><strong id="billAddons">₹0</strong></div>
+            <div class="bill-row"><span>Delivery Charge</span><strong id="billDelivery">₹0</strong></div>
+            <div class="bill-total"><span>Total Payable</span><span id="billTotal">₹0</span></div>
+          </div>
+
+          <button class="btn btn-whatsapp" type="submit" style="width: 100%; padding: 14px;">
+            Place Order on WhatsApp →
+          </button>
+        </form>
+      </div>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast">Added to your cake basket!</div>
+
+  <!-- ========================================================================
+       JAVASCRIPT: MENU, LIVE WEIGHT PRICING, CART & WHATSAPP ORDERING
+       ======================================================================== -->
+  <script>
+    (function () {
+      const WHATSAPP_NO = "917827566682";
+
+      // Cake Catalog (Edit prices/names anytime here!)
+      const CAKES = [
+        {
+          id: "belgian-truffle",
+          name: "Belgian Chocolate Truffle",
+          category: "chocolate",
+          tag: "Bestseller",
+          desc: "Rich dark chocolate sponge layered with silky Belgian chocolate ganache and glossy drip.",
+          img: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 549, "1 Kg": 999, "2 Kg": 1899 }
+        },
+        {
+          id: "strawberry-blush",
+          name: "Strawberry Blush Cream",
+          category: "fruit",
+          tag: "Instagram Hit",
+          desc: "Soft vanilla sponge frosted with blush pink buttercream, white chocolate drip, and fresh strawberries.",
+          img: "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 599, "1 Kg": 1099, "2 Kg": 2099 }
+        },
+        {
+          id: "red-velvet",
+          name: "Red Velvet Cream Cheese",
+          category: "gourmet",
+          tag: "Anniversary Fav",
+          desc: "Velvety cocoa-tinted red sponge paired with smooth, lightly sweet cream cheese frosting.",
+          img: "https://images.unsplash.com/photo-1586788680434-30d324b2d46f?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 649, "1 Kg": 1199, "2 Kg": 2299 }
+        },
+        {
+          id: "ferrero-hazelnut",
+          name: "Hazelnut Choco Crunch",
+          category: "chocolate",
+          tag: "Premium",
+          desc: "Roasted hazelnut praline layered with chocolate mousse, crisp wafer crunch, and rich ganache.",
+          img: "https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 749, "1 Kg": 1399, "2 Kg": 2699 }
+        },
+        {
+          id: "classic-pineapple",
+          name: "Fresh Pineapple Delight",
+          category: "fruit",
+          tag: "Classic",
+          desc: "Light, fluffy vanilla cake filled with juicy pineapple compote and whipped fresh cream.",
+          img: "https://images.unsplash.com/photo-1535141192574-5d4897c12636?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 449, "1 Kg": 849, "2 Kg": 1599 }
+        },
+        {
+          id: "butterscotch-crunch",
+          name: "Caramel Butterscotch Crunch",
+          category: "fruit",
+          tag: "Family Fav",
+          desc: "Golden caramel drizzle over soft sponge packed with crunchy homemade butterscotch praline.",
+          img: "https://images.unsplash.com/photo-1621303837174-89787a7d4729?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 499, "1 Kg": 949, "2 Kg": 1799 }
+        },
+        {
+          id: "biscoff-cheesecake",
+          name: "Lotus Biscoff Cheesecake",
+          category: "gourmet",
+          tag: "Chef Special",
+          desc: "Creamy no-bake cheesecake on a caramelized Biscoff biscuit base topped with melted cookie butter.",
+          img: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 799, "1 Kg": 1499, "2 Kg": 2899 }
+        },
+        {
+          id: "rasmalai-fusion",
+          name: "Royal Rasmalai Pistachio",
+          category: "gourmet",
+          tag: "Festive Hit",
+          desc: "Cardamom-infused sponge soaked in saffron rasmalai milk, topped with pistachios and rose petals.",
+          img: "https://images.unsplash.com/photo-1558301211-0d8c8ddee6ec?auto=format&fit=crop&w=700&q=80",
+          prices: { "0.5 Kg": 649, "1 Kg": 1199, "2 Kg": 2299 }
+        },
+        {
+          id: "cupcake-box",
+          name: "Assorted Cupcakes & Jar Box",
+          category: "jars",
+          tag: "Gift Combo",
+          desc: "A celebration box of assorted chocolate, red velvet, and vanilla frosted gourmet cupcakes.",
+          img: "https://images.unsplash.com/photo-1587668178277-295251f900ce?auto=format&fit=crop&w=700&q=80",
+          prices: { "Box of 4": 399, "Box of 6": 549, "Box of 12": 999 }
+        }
+      ];
+
+      let cart = [];
+      let activeCategory = "all";
+      const selectedWeights = {};
+
+      // Set default today date on date inputs
+      const todayISO = new Date().toISOString().split("T")[0];
+      document.getElementById("orderDate").value = todayISO;
+      document.getElementById("orderDate").min = todayISO;
+      document.getElementById("custDate").value = todayISO;
+      document.getElementById("custDate").min = todayISO;
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // Mobile Navigation Toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.getElementById("navLinks");
+      menuToggle.addEventListener("click", (e) => {
+        e.stopPropagation();
+        navLinks.classList.toggle("open");
+      });
+      navLinks.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => navLinks.classList.remove("open")));
+      document.addEventListener("click", (e) => {
+        if (!navLinks.contains(e.target) && e.target !== menuToggle) navLinks.classList.remove("open");
+      });
+
+      // Toast helper
+      let toastTimer;
+      function showToast(msg) {
+        const toast = document.getElementById("toast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      // Render Cake Cards
+      const cakeGrid = document.getElementById("cakeGrid");
+      function renderCakes() {
+        const searchTerm = document.getElementById("cakeSearch").value.trim().toLowerCase();
+        const filtered = CAKES.filter((c) => {
+          const matchCat = activeCategory === "all" || c.category === activeCategory;
+          const matchText = c.name.toLowerCase().includes(searchTerm) || c.desc.toLowerCase().includes(searchTerm);
+          return matchCat && matchText;
+        });
+
+        if (!filtered.length) {
+          cakeGrid.innerHTML = `<p style="grid-column:1/-1;text-align:center;color:var(--ink-600);padding:30px;">No cakes matched your search. Try browsing All Cakes or request a Custom Cake below!</p>`;
+          return;
+        }
+
+        cakeGrid.innerHTML = filtered.map((cake) => {
+          const weights = Object.keys(cake.prices);
+          const currentWeight = selectedWeights[cake.id] || weights[0];
+          const currentPrice = cake.prices[currentWeight];
+
+          return `
+            <article class="cake-card">
+              <div class="cake-img-wrap">
+                <img src="${cake.img}" alt="${cake.name}" loading="lazy">
+                <div class="cake-badges">
+                  <span class="tag-pill">${cake.tag}</span>
+                  <span class="veg-badge"><span class="veg-dot"></span>Eggless</span>
+                </div>
+              </div>
+              <div class="cake-body">
+                <h3>${cake.name}</h3>
+                <p class="cake-desc">${cake.desc}</p>
+                <div class="weight-selector">
+                  ${weights.map((w) => `
+                    <button type="button" class="weight-opt ${w === currentWeight ? "active" : ""}" data-cake="${cake.id}" data-weight="${w}">
+                      ${w}
+                    </button>
+                  `).join("")}
+                </div>
+                <div class="cake-footer">
+                  <div class="price-block">
+                    <strong>₹${currentPrice}</strong>
+                    <small>${currentWeight} · Inclusive of taxes</small>
+                  </div>
+                  <button type="button" class="add-cart-btn" data-add="${cake.id}">+ Add to Cart</button>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join("");
+      }
+
+      // Event Delegation for Weight Selection & Add to Cart
+      cakeGrid.addEventListener("click", (e) => {
+        const weightBtn = e.target.closest(".weight-opt");
+        if (weightBtn) {
+          selectedWeights[weightBtn.dataset.cake] = weightBtn.dataset.weight;
+          renderCakes();
+          return;
+        }
+
+        const addBtn = e.target.closest(".add-cart-btn");
+        if (addBtn) {
+          const cake = CAKES.find((c) => c.id === addBtn.dataset.add);
+          const weight = selectedWeights[cake.id] || Object.keys(cake.prices)[0];
+          const price = cake.prices[weight];
+          const key = `${cake.id}__${weight}`;
+
+          const existing = cart.find((item) => item.key === key);
+          if (existing) {
+            existing.qty += 1;
+          } else {
+            cart.push({ key, name: cake.name, weight, price, qty: 1 });
+          }
+
+          updateCartUI();
+          showToast(`Added ${cake.name} (${weight}) to basket!`);
+        }
+      });
+
+      // Category Filters & Search
+      document.getElementById("filterPills").addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-btn");
+        if (!btn) return;
+        document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCategory = btn.dataset.cat;
+        renderCakes();
+      });
+
+      document.getElementById("cakeSearch").addEventListener("input", renderCakes);
+
+      // Cart Drawer Open / Close
+      const cartDrawer = document.getElementById("cartDrawer");
+      const drawerBackdrop = document.getElementById("drawerBackdrop");
+
+      function openCart() {
+        cartDrawer.classList.add("open");
+        drawerBackdrop.classList.add("open");
+      }
+      function closeCart() {
+        cartDrawer.classList.remove("open");
+        drawerBackdrop.classList.remove("open");
+      }
+
+      document.getElementById("openCartBtn").addEventListener("click", openCart);
+      document.getElementById("closeCartBtn").addEventListener("click", closeCart);
+      drawerBackdrop.addEventListener("click", closeCart);
+
+      // Calculate & Render Cart + Bill
+      function updateCartUI() {
+        const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+        document.getElementById("cartCount").textContent = totalQty;
+
+        const listEl = document.getElementById("cartItemsList");
+        const checkoutEl = document.getElementById("checkoutArea");
+
+        if (!cart.length) {
+          listEl.innerHTML = `
+            <div class="empty-cart">
+              <p style="font-size:2.4rem;margin-bottom:8px;">🎂</p>
+              <strong>Your cake basket is empty</strong>
+              <p style="font-size:0.88rem;margin-top:6px;">Pick a freshly baked cake from the menu to start your order.</p>
+            </div>
+          `;
+          checkoutEl.style.display = "none";
+          return;
+        }
+
+        checkoutEl.style.display = "block";
+        listEl.innerHTML = cart.map((item, idx) => `
+          <div class="cart-item">
+            <div>
+              <strong>${item.name}</strong>
+              <small>${item.weight} · ₹${item.price} each</small>
+            </div>
+            <div class="qty-control">
+              <button type="button" class="qty-btn" data-idx="${idx}" data-delta="-1">−</button>
+              <strong>${item.qty}</strong>
+              <button type="button" class="qty-btn" data-idx="${idx}" data-delta="1">+</button>
+            </div>
+          </div>
+        `).join("");
+
+        updateBill();
+      }
+
+      document.getElementById("cartItemsList").addEventListener("click", (e) => {
+        const btn = e.target.closest(".qty-btn");
+        if (!btn) return;
+        const idx = parseInt(btn.dataset.idx, 10);
+        const delta = parseInt(btn.dataset.delta, 10);
+        cart[idx].qty += delta;
+        if (cart[idx].qty <= 0) cart.splice(idx, 1);
+        updateCartUI();
+      });
+
+      function updateBill() {
+        const subtotal = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+        let addonsTotal = 0;
+        document.querySelectorAll(".addon-check:checked").forEach((chk) => {
+          addonsTotal += parseInt(chk.dataset.price, 10);
+        });
+
+        const slotSelect = document.getElementById("orderSlot");
+        const midnightFee = parseInt(slotSelect.selectedOptions[0].dataset.fee || "0", 10);
+        const baseDelivery = subtotal >= 799 ? 0 : 50;
+        const delivery = baseDelivery + midnightFee;
+        const grandTotal = subtotal + addonsTotal + delivery;
+
+        document.getElementById("billSubtotal").textContent = `₹${subtotal}`;
+        document.getElementById("billAddons").textContent = `₹${addonsTotal}`;
+        document.getElementById("billDelivery").textContent = delivery === 0 ? "FREE" : `₹${delivery}`;
+        document.getElementById("billTotal").textContent = `₹${grandTotal}`;
+      }
+
+      document.querySelectorAll(".addon-check").forEach((c) => c.addEventListener("change", updateBill));
+      document.getElementById("orderSlot").addEventListener("change", updateBill);
+
+      // Submit Cart Order to WhatsApp
+      document.getElementById("cartCheckoutForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!cart.length) return;
+
+        const name = document.getElementById("orderName").value.trim();
+        const phone = document.getElementById("orderPhone").value.trim();
+        const msgOnCake = document.getElementById("orderMsg").value.trim() || "No message";
+        const date = document.getElementById("orderDate").value;
+        const slot = document.getElementById("orderSlot").value;
+        const address = document.getElementById("orderAddress").value.trim();
+
+        const itemsText = cart.map((i, n) => `${n + 1}. ${i.name} (${i.weight}) × ${i.qty} = ₹${i.price * i.qty}`).join("\n");
+        const addons = Array.from(document.querySelectorAll(".addon-check:checked")).map((c) => c.value);
+        const total = document.getElementById("billTotal").textContent;
+
+        const waMessage = [
+          "*🎂 New Cake Order — Crumb & Cream Delhi*",
+          "",
+          "*Order Items:*",
+          itemsText,
+          addons.length ? `*Add-ons:* ${addons.join(", ")}` : "*Add-ons:* Knife & Basic Candles (Free)",
+          `*Total Estimate:* ${total}`,
+          "",
+          `*Message on Cake:* ${msgOnCake}`,
+          `*Delivery Date:* ${date}`,
+          `*Time Slot:* ${slot}`,
+          "",
+          `*Customer:* ${name}`,
+          `*Mobile:* ${phone}`,
+          `*Delhi Address:* ${address}`
+        ].join("\n");
+
+        window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(waMessage)}`, "_blank", "noopener");
+      });
+
+      // Submit Custom Cake Request to WhatsApp
+      document.getElementById("customCakeForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+        const waText = [
+          "*✨ Custom Cake Enquiry — Crumb & Cream Delhi*",
+          `• *Name:* ${document.getElementById("custName").value.trim()}`,
+          `• *Mobile:* ${document.getElementById("custPhone").value.trim()}`,
+          `• *Occasion:* ${document.getElementById("custOccasion").value}`,
+          `• *Flavour:* ${document.getElementById("custFlavour").value}`,
+          `• *Weight:* ${document.getElementById("custWeight").value}`,
+          `• *Delivery Date:* ${document.getElementById("custDate").value}`,
+          `• *Design & Cake Text:* ${document.getElementById("custNotes").value.trim() || "Will share reference photo here"}`
+        ].join("\n");
+
+        window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(waText)}`, "_blank", "noopener");
+      });
+
+      // Initialize Menu & Cart
+      renderCakes();
+      updateCartUI();
+    })();
+  </script>
+</body>
+</html>
